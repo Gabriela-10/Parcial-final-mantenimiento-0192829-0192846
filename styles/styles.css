@@ -308,3 +308,40 @@ footer img {
   footer img { height: 50px; }
 }
 /*------------------------------------------------------------------------*/
+
+/*javascript mujajsaajkajsdk*/
+/* 1. Header al hacer scroll */
+.header--scroll {
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+}
+
+/* 3. Animación de productos */
+.producto {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+.producto--visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* 4. Botón volver arriba */
+#volver-arriba {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  width: 45px;
+  height: 45px;
+  border: none;
+  border-radius: 50%;
+  font-size: 1.4rem;
+  cursor: pointer;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.3s;
+}
+#volver-arriba.visible {
+  opacity: 1;
+  pointer-events: auto;
+}
