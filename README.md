@@ -42,7 +42,7 @@ Diseñar y desarrollar una página web que permita promocionar los productos y s
 
 El sitio web será publicado mediante **GitHub Pages**.
 
-**Enlace:** Pendiente de publicación.
+**Enlace:** https://gabriela-10.github.io/panaderia-gaby.github.io/
 
 ## 8. Documentación complementaria
 
